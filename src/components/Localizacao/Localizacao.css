@@ -1,0 +1,106 @@
+.localizacao {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+  padding: var(--space-2xl) var(--space-md);
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.localizacao__eyebrow {
+  display: block;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+  margin-bottom: var(--space-xs);
+}
+
+.localizacao__nome {
+  font-size: var(--fs-xl);
+  color: var(--color-text);
+  margin-bottom: var(--space-sm);
+}
+
+.localizacao__endereco {
+  color: var(--color-text-muted);
+  font-size: var(--fs-base);
+  line-height: 1.6;
+  margin-bottom: var(--space-md);
+}
+
+.localizacao__horarios {
+  margin-bottom: var(--space-lg);
+}
+
+.localizacao__horario-linha {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  padding: var(--space-xs) 0;
+  border-bottom: 1px solid var(--color-border);
+  font-size: var(--fs-sm);
+  color: var(--color-text-muted);
+}
+
+.localizacao__horario-linha span:first-child {
+  color: var(--color-text);
+  font-weight: 600;
+}
+
+.localizacao__acoes {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.localizacao__botao {
+  display: block;
+  text-align: center;
+  padding: var(--space-sm) var(--space-md);
+  border-radius: 999px;
+  font-weight: 600;
+}
+
+.localizacao__botao--primario {
+  background-color: var(--color-primary);
+  color: var(--color-text-inverse);
+}
+
+.localizacao__botao--primario:hover {
+  background-color: var(--color-primary-dark);
+}
+
+.localizacao__botao--whatsapp {
+  background-color: #25d366;
+  color: #ffffff;
+}
+
+.localizacao__botao--whatsapp:hover {
+  filter: brightness(0.95);
+}
+
+.localizacao__mapa {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+}
+
+@media (min-width: 768px) {
+  .localizacao {
+    flex-direction: row;
+    align-items: stretch;
+  }
+
+  .localizacao__info,
+  .localizacao__mapa {
+    flex: 1;
+  }
+
+  .localizacao__mapa {
+    aspect-ratio: auto;
+  }
+}

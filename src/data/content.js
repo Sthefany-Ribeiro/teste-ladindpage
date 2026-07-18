@@ -94,3 +94,14 @@ export const avaliacoes = {
     },
   ],
 }
+
+export const localizacao = {
+  nome: 'Studio K Natal',
+  endereco: 'Rua Ingazeira, 06 - Lj 01 - Cidade Verde',
+  cidadeCep: 'Parnamirim - RN, 59152-130',
+  horarios: [
+    { dias: 'Terça a sábado', horario: '09:00 – 18:00' },
+    { dias: 'Domingo e segunda-feira', horario: 'Fechado' },
+  ],
+  enderecoCompleto: 'Rua Ingazeira, 06 - Lj 01 - Cidade Verde, Parnamirim - RN, 59152-130',
+}
