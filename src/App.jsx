@@ -1,9 +1,9 @@
-import './App.css'
+import Hero from './components/Hero/Hero'
 
 function App() {
   return (
     <>
-      <p>Studio K Natal</p>
+      <Hero />
     </>
   )
 }
