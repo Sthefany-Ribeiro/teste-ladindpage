@@ -1,0 +1,53 @@
+:root {
+  /* ===== CORES ===== */
+  /* Base */
+  --color-bg: #FBF7F2;
+  --color-bg-alt: #F3EAE0;
+
+  /* Primária — marrom quente / terracota */
+  --color-primary: #8A5A3B;
+  --color-primary-dark: #6B4429;
+  --color-primary-light: #A97652;
+
+  /* Acento — dourado suave */
+  --color-accent: #C9A15C;
+
+  /* Texto */
+  --color-text: #2E2018;
+  --color-text-muted: #6B5D52;
+  --color-text-inverse: #FBF7F2;
+
+  /* Utilidade */
+  --color-white: #FFFFFF;
+  --color-border: #E4D8C9;
+
+  /* ===== TIPOGRAFIA ===== */
+  --font-heading: 'Fraunces', serif;
+  --font-body: 'Inter', sans-serif;
+
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-base: 1rem;
+  --fs-lg: 1.25rem;
+  --fs-xl: 1.75rem;
+  --fs-2xl: 2.5rem;
+  --fs-3xl: 3.5rem;
+
+  /* ===== ESPAÇAMENTO ===== */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2.5rem;
+  --space-xl: 4rem;
+  --space-2xl: 6rem;
+
+  /* ===== LAYOUT ===== */
+  --max-width: 1200px;
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+
+  /* ===== SOMBRA ===== */
+  --shadow-sm: 0 2px 8px rgba(46, 32, 24, 0.08);
+  --shadow-md: 0 8px 24px rgba(46, 32, 24, 0.12);
+}
