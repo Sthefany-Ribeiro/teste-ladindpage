@@ -42,3 +42,31 @@ export const diferenciais = [
     descricao: 'Equipe capacitada e comprometida com a sua experiência.',
   },
 ]
+
+export const galeria = [
+  { id: 'galeria-1', legenda: 'Espaço do salão' },
+  { id: 'galeria-2', legenda: 'Cabelo' },
+  { id: 'galeria-3', legenda: 'Unhas' },
+  { id: 'galeria-4', legenda: 'Depilação / cílios' },
+  { id: 'galeria-5', legenda: 'Equipe' },
+  { id: 'galeria-6', legenda: 'Resultado' },
+]
+
+export const sobre = {
+  eyebrow: 'Sobre o Studio K',
+  headline: 'Um espaço dedicado ao cuidado completo, do cabelo à pele.',
+  pontos: [
+    {
+      numero: '01',
+      texto: 'Cada atendimento começa com escuta — para entender o que você busca e como quer se sentir ao sair daqui.',
+    },
+    {
+      numero: '02',
+      texto: 'Cabelos, unhas e depilação são tratados com a mesma atenção técnica, sem pressa e sem descuido em nenhuma etapa.',
+    },
+    {
+      numero: '03',
+      texto: 'O Studio K é o espaço onde autocuidado se torna rotina — acolhedor, atento e pensado para valorizar você.',
+    },
+  ],
+}

@@ -1,6 +1,8 @@
 import Hero from './components/Hero/Hero'
 import Servicos from './components/Servicos/Servicos'
 import Diferenciais from './components/Diferenciais/Diferenciais'
+import Galeria from './components/Galeria/Galeria'
+import SobreOStudio from './components/SobreOStudio/SobreOStudio'
 
 function App() {
   return (
@@ -8,6 +10,8 @@ function App() {
       <Hero />
       <Servicos />
       <Diferenciais />
+      <Galeria />
+      <SobreOStudio />
     </>
   )
 }

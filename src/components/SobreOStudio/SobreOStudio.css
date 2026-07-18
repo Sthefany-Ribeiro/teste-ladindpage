@@ -1,0 +1,49 @@
+.sobre {
+  padding: var(--space-2xl) var(--space-md);
+  max-width: var(--max-width);
+  margin: 0 auto;
+  text-align: center;
+}
+
+.sobre__eyebrow {
+  display: block;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+  margin-bottom: var(--space-xs);
+}
+
+.sobre__headline {
+  font-size: var(--fs-2xl);
+  color: var(--color-text);
+  max-width: 640px;
+  margin: 0 auto var(--space-xl);
+}
+
+.sobre__pontos {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-lg);
+  text-align: left;
+}
+
+.sobre-ponto__numero {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: var(--fs-lg);
+  color: var(--color-accent);
+  margin-bottom: var(--space-xs);
+}
+
+.sobre-ponto__texto {
+  color: var(--color-text-muted);
+  font-size: var(--fs-base);
+}
+
+@media (min-width: 768px) {
+  .sobre__pontos {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
