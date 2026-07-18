@@ -70,3 +70,27 @@ export const sobre = {
     },
   ],
 }
+
+export const avaliacoes = {
+  notaGeral: 5.0,
+  totalEstrelas: 5,
+  totalAvaliacoes: 54,
+  linkGoogle: 'https://share.google/5HqUZzU1EZZ8tPJdx',
+  depoimentos: [
+    {
+      id: 'isabelly',
+      nome: 'Isabelly Lorena Penha Verissimo',
+      texto: 'A experiência foi ótima, todas as cabeleireiras são bem atenciosas, sempre prezando pelo gosto de sua cliente. Ademais, super recomendado.',
+    },
+    {
+      id: 'cristina',
+      nome: 'Cristina Palhares',
+      texto: 'Ótima localização, a equipe excelente, as meninas muito solícitas e serviço impecável. Sem falar no bolo e no cafezinho. Indico de olhos fechados.',
+    },
+    {
+      id: 'arraso',
+      nome: 'Arraso Make-up',
+      texto: 'Atendimento impecável! Ambiente agradável, profissional super atenciosa. Trabalho feito com muito capricho e qualidade.',
+    },
+  ],
+}
