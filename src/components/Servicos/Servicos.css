@@ -1,0 +1,61 @@
+.servicos {
+  padding: var(--space-2xl) var(--space-md);
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.servicos__header {
+  text-align: center;
+  margin-bottom: var(--space-xl);
+}
+
+.servicos__eyebrow {
+  display: block;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+  margin-bottom: var(--space-xs);
+}
+
+.servicos__title {
+  font-size: var(--fs-2xl);
+  color: var(--color-text);
+}
+
+.servicos__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-md);
+}
+
+.servico-card {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-lg);
+  transition: box-shadow 0.15s ease, transform 0.15s ease;
+}
+
+.servico-card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+.servico-card__title {
+  font-size: var(--fs-xl);
+  color: var(--color-primary);
+  margin-bottom: var(--space-xs);
+}
+
+.servico-card__descricao {
+  color: var(--color-text-muted);
+  font-size: var(--fs-base);
+}
+
+@media (min-width: 768px) {
+  .servicos__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
